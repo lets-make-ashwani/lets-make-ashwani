@@ -1,120 +1,107 @@
 <div align="center">
 
-# Ashwani Vishwakarma
+<img src="./assets/header.svg" alt="Ashwani Vishwakarma — Python Developer, Backend & AI Automation" width="100%" />
 
-**Python Developer | Backend Developer | AI & Automation | API Development**
+<br/><br/>
 
-BCA Graduate · MCA Student · Kanpur, India
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-ashwani.online-0D1117?style=flat-square&logo=googlechrome&logoColor=58A6FF)](https://ashwani.online)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ashwani_Vishwakarma-0D1117?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/ashwani-vishwakarma-54104432a/)
-[![X](https://img.shields.io/badge/X-@ashwaniVish1508-0D1117?style=flat-square&logo=x&logoColor=FFFFFF)](https://x.com/ashwaniVish1508)
-[![Email](https://img.shields.io/badge/Email-ashwaniv1508@gmail.com-0D1117?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:ashwaniv1508@gmail.com)
+<a href="https://ashwani.online"><img src="https://img.shields.io/badge/Portfolio-ashwani.online-0B1120?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/ashwani-vishwakarma-54104432a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0B1120?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>&nbsp;
+<a href="https://x.com/ashwaniVish1508"><img src="https://img.shields.io/badge/X-@ashwaniVish1508-0B1120?style=for-the-badge&logo=x&logoColor=FFFFFF" alt="X" /></a>&nbsp;
+<a href="mailto:ashwaniv1508@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-0B1120?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>&nbsp;
+<img src="https://img.shields.io/github/followers/lets-make-ashwani?style=for-the-badge&label=Followers&color=1E293B&labelColor=0B1120&logo=github&logoColor=FFFFFF" alt="GitHub Followers" />
 
 </div>
 
----
+<br/>
 
-## About Me
+<img src="./assets/terminal.svg" alt="Developer profile card in Python" width="100%" />
 
-I am a backend-focused software developer building practical web applications, REST APIs, automation pipelines, and AI-assisted tools. Most of my work centers on turning real-world workflows—data extraction, automated content pipelines, financial analysis interfaces, and full-stack management systems—into clean, deployable software.
+<br/><br/>
 
-- **Education:** Bachelor of Computer Applications (BCA) Graduate · Master of Computer Applications (MCA) Student
-- **Focus Areas:** Python backend architecture, REST API design, LLM integration, web scraping, and workflow automation
-- **Currently Building:** Scalable FastAPI services, autonomous Telegram/web automation engines, and AI-powered SaaS products
-- **Location:** Kanpur, India
+<img src="./assets/divider.svg" width="100%" alt="" />
 
----
-
-## Technical Stack
-
-Verified from public repositories in this profile:
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB)
-![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css3&logoColor=1572B6)
-
-**Backend & APIs**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=009688)
-![Django](https://img.shields.io/badge/Django_REST-161B22?style=flat-square&logo=django&logoColor=44B78B)
-![Flask](https://img.shields.io/badge/Flask-161B22?style=flat-square&logo=flask&logoColor=FFFFFF)
-![Node.js](https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=339933)
-![Express.js](https://img.shields.io/badge/Express.js-161B22?style=flat-square&logo=express&logoColor=FFFFFF)
-![Prisma](https://img.shields.io/badge/Prisma-161B22?style=flat-square&logo=prisma&logoColor=FFFFFF)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-161B22?style=flat-square&logo=sqlalchemy&logoColor=D71F00)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=FFFFFF)
-![Vite](https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=646CFF)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
-
-**Databases**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1)
-![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=47A248)
-![SQLite](https://img.shields.io/badge/SQLite-161B22?style=flat-square&logo=sqlite&logoColor=003B57)
-
-**AI & Automation**
-
-![Groq](https://img.shields.io/badge/Groq_API-161B22?style=flat-square&logo=lightning&logoColor=F55036)
-![Gemini](https://img.shields.io/badge/Gemini_API-161B22?style=flat-square&logo=googlegemini&logoColor=8E75B2)
-![Playwright](https://img.shields.io/badge/Playwright-161B22?style=flat-square&logo=playwright&logoColor=2EAD33)
-![Telegram](https://img.shields.io/badge/Telegram_Bots-161B22?style=flat-square&logo=telegram&logoColor=26A5E4)
-![OpenCV](https://img.shields.io/badge/OpenCV-161B22?style=flat-square&logo=opencv&logoColor=5C3EE8)
-
-**Tools & Deployment**
-
-![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED)
-![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=FFFFFF)
-![VS Code](https://img.shields.io/badge/VS_Code-161B22?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
-![Vercel](https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=FFFFFF)
-![Render](https://img.shields.io/badge/Render-161B22?style=flat-square&logo=render&logoColor=46E3B7)
-
-*Coursework & additional tools:* Java · C · MySQL · n8n
-
----
-
-## Featured Projects
-
-| Project | Description | Core Stack | Links |
-|---|---|---|---|
-| **[IPO-Genius-AI](https://github.com/lets-make-ashwani/IPO-Genius-AI)** | Full-stack AI-powered IPO research SaaS with JWT auth, scheduled updates, Alembic migrations, and containerized backend. | FastAPI · PostgreSQL · Next.js · TypeScript · Docker | [Repo](https://github.com/lets-make-ashwani/IPO-Genius-AI) · [Live](https://ipo-genius-ai.vercel.app) |
-| **[product-scraper-](https://github.com/lets-make-ashwani/product-scraper-)** | Cloud-native multi-platform product scraper and Groq AI-enhanced Telegram publishing engine (Meesho, Flipkart, Myntra, Amazon). | FastAPI · Motor/MongoDB · Playwright · Groq · Pyrogram | [Repo](https://github.com/lets-make-ashwani/product-scraper-) |
-| **[aiwebscraper](https://github.com/lets-make-ashwani/aiwebscraper)** | **LeadForge AI** — Full-stack lead finder and website auditor SaaS with Playwright scraping, AI analysis, and Excel/PDF export. | FastAPI · MongoDB · Playwright · Groq/Gemini · Next.js | [Repo](https://github.com/lets-make-ashwani/aiwebscraper) · [Live](https://aiwebscraper.vercel.app) |
-| **[demo-bots](https://github.com/lets-make-ashwani/demo-bots)** | Multi-service Telegram automation platform combining an AI assistant bot, content pipelines, and a unified web control panel. | Python · FastAPI · Pyrogram · Groq · MongoDB · Next.js | [Repo](https://github.com/lets-make-ashwani/demo-bots) · [Live](https://demo-bots-ashy.vercel.app) |
-| **[delta-bot](https://github.com/lets-make-ashwani/delta-bot)** | Multi-agent algorithmic trading desk and real-time dashboard integrating Delta Exchange APIs, technical indicators, and Groq AI. | Python · Flask · Delta REST API · Pandas · Groq AI | [Repo](https://github.com/lets-make-ashwani/delta-bot) |
-| **[EduDesk](https://github.com/lets-make-ashwani/EduDesk)** | Full-stack school management system with role-based JWT authentication, student/teacher workflows, and Razorpay integration. | Django REST · PostgreSQL · SimpleJWT · Razorpay · React | [Repo](https://github.com/lets-make-ashwani/EduDesk) · [Live](https://edu-desk-beryl.vercel.app) |
-
----
-
-## GitHub Statistics
+<h2 align="center">Tech Stack</h2>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=lets-make-ashwani&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lets-make-ashwani&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" />
+<img src="https://skillicons.dev/icons?i=python,ts,js,html,css,fastapi,django,flask,nodejs,express,prisma,react&theme=dark&perline=12" alt="Core Languages and Frameworks" />
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=nextjs,vite,tailwind,postgres,mongodb,sqlite,docker,git,github,vscode,vercel&theme=dark&perline=11" alt="Frontend, Databases and DevOps" />
+
+<br/><br/>
+
+![Groq API](https://img.shields.io/badge/Groq_API-111827?style=flat-square&logo=lightning&logoColor=F55036)
+![Gemini API](https://img.shields.io/badge/Gemini_API-111827?style=flat-square&logo=googlegemini&logoColor=8E75B2)
+![Playwright](https://img.shields.io/badge/Playwright-111827?style=flat-square&logo=playwright&logoColor=2EAD33)
+![Telegram Bots](https://img.shields.io/badge/Telegram_Bots-111827?style=flat-square&logo=telegram&logoColor=26A5E4)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-111827?style=flat-square&logo=sqlalchemy&logoColor=D71F00)
+![Render](https://img.shields.io/badge/Render-111827?style=flat-square&logo=render&logoColor=46E3B7)
+![OpenCV](https://img.shields.io/badge/OpenCV-111827?style=flat-square&logo=opencv&logoColor=5C3EE8)
+
+<sub>Coursework &amp; currently exploring: Java · C · MySQL · n8n</sub>
 
 </div>
+
+<br/>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<h2 align="center">Featured Projects</h2>
+
+<table align="center" border="0" cellpadding="6" cellspacing="0">
+  <tr>
+    <td width="50%" align="center" style="border:none;">
+      <a href="https://github.com/lets-make-ashwani/IPO-Genius-AI"><img src="./assets/card-ipo.svg" alt="IPO Genius AI" width="100%" /></a>
+    </td>
+    <td width="50%" align="center" style="border:none;">
+      <a href="https://github.com/lets-make-ashwani/product-scraper-"><img src="./assets/card-scraper.svg" alt="Product Scraper Engine" width="100%" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" style="border:none;">
+      <a href="https://github.com/lets-make-ashwani/aiwebscraper"><img src="./assets/card-leadforge.svg" alt="LeadForge AI" width="100%" /></a>
+    </td>
+    <td width="50%" align="center" style="border:none;">
+      <a href="https://github.com/lets-make-ashwani/demo-bots"><img src="./assets/card-bots.svg" alt="Demo Bots Suite" width="100%" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" style="border:none;">
+      <a href="https://github.com/lets-make-ashwani/delta-bot"><img src="./assets/card-delta.svg" alt="Delta Scalper Swarm" width="100%" /></a>
+    </td>
+    <td width="50%" align="center" style="border:none;">
+      <a href="https://github.com/lets-make-ashwani/EduDesk"><img src="./assets/card-edudesk.svg" alt="EduDesk ERP" width="100%" /></a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <sub>Live demos: <a href="https://ipo-genius-ai.vercel.app">IPO Genius AI</a> · <a href="https://aiwebscraper.vercel.app">LeadForge AI</a> · <a href="https://demo-bots-ashy.vercel.app">Demo Bots</a> · <a href="https://edu-desk-beryl.vercel.app">EduDesk</a> · <a href="https://github.com/lets-make-ashwani?tab=repositories">View all 30+ repos →</a></sub>
+</p>
+
+<br/>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<h2 align="center">GitHub Analytics</h2>
 
 <div align="center">
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=lets-make-ashwani&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=FFFFFF&area=true&area_color=1F6FEB&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=lets-make-ashwani&show_icons=true&hide_border=true&bg_color=0B1120&title_color=38BDF8&icon_color=34D399&text_color=CBD5E1&border_radius=12" alt="GitHub Stats" />&nbsp;&nbsp;
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lets-make-ashwani&layout=compact&langs_count=8&hide_border=true&bg_color=0B1120&title_color=38BDF8&text_color=CBD5E1&border_radius=12" alt="Top Languages" />
+
+<br/><br/>
+
+<img width="92%" src="https://streak-stats.demolab.com/?user=lets-make-ashwani&hide_border=true&background=0B1120&stroke=1E293B&ring=38BDF8&fire=34D399&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&border_radius=12" alt="GitHub Streak Stats" />
+
+<br/><br/>
+
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=lets-make-ashwani&bg_color=0B1120&color=94A3B8&line=38BDF8&point=34D399&area=true&area_color=1D4ED8&hide_border=true&radius=12&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" />
 
 </div>
 
----
+<br/>
 
-## Connect
-
-- **Portfolio:** [ashwani.online](https://ashwani.online)
-- **LinkedIn:** [linkedin.com/in/ashwani-vishwakarma-54104432a](https://www.linkedin.com/in/ashwani-vishwakarma-54104432a/)
-- **X (Twitter):** [@ashwaniVish1508](https://x.com/ashwaniVish1508)
-- **Email:** [ashwaniv1508@gmail.com](mailto:ashwaniv1508@gmail.com)
+<img src="./assets/footer.svg" alt="Footer" width="100%" />

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="190" viewBox="0 0 570 190" fill="none">
+  <defs>
+    <linearGradient id="top_card-leadforge" x1="0" y1="0" x2="570" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="cardbg_card-leadforge" x1="0" y1="0" x2="570" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1322"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="568.5" height="188.5" rx="14" fill="url(#cardbg_card-leadforge)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="16" y="0" width="538" height="3.5" rx="1.75" fill="url(#top_card-leadforge)"/>
+
+  <!-- Status Badge -->
+  <rect x="486.0" y="22" width="60.0" height="26" rx="13" fill="#0B1120" stroke="#34D399" stroke-opacity="0.55" stroke-width="1"/>
+  <circle cx="499.0" cy="35" r="3.5" fill="#34D399"/>
+  <text x="527.0" y="39" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.6" fill="#34D399">LIVE</text>
+
+  <!-- Title -->
+  <text x="24" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#F8FAFC">LeadForge AI</text>
+
+  <!-- Description -->
+  <text x="24" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" fill="#94A3B8">AI lead finder &amp; website auditor SaaS with Google Maps</text>
+  <text x="24" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" fill="#94A3B8">scraping, CRM workspace, and Excel/PDF report exports.</text>
+
+  <!-- Tech Pills -->
+  <rect x="24" y="138" width="75" height="26" rx="6" fill="#0F172A" stroke="#263248" stroke-width="1"/><text x="61.6" y="155" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#CBD5E1">FastAPI</text><rect x="107.19999999999999" y="138" width="75" height="26" rx="6" fill="#0F172A" stroke="#263248" stroke-width="1"/><text x="144.8" y="155" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#CBD5E1">MongoDB</text><rect x="190.39999999999998" y="138" width="98" height="26" rx="6" fill="#0F172A" stroke="#263248" stroke-width="1"/><text x="239.4" y="155" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#CBD5E1">Playwright</text><rect x="296.4" y="138" width="68" height="26" rx="6" fill="#0F172A" stroke="#263248" stroke-width="1"/><text x="330.2" y="155" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#CBD5E1">Gemini</text><rect x="372.0" y="138" width="75" height="26" rx="6" fill="#0F172A" stroke="#263248" stroke-width="1"/><text x="409.6" y="155" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#CBD5E1">Next.js</text>
+</svg>

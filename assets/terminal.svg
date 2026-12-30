@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="268" viewBox="0 0 1200 268" fill="none">
+  <defs>
+    <style>
+      .cur { animation: cur 1s step-end infinite; }
+      @keyframes cur {
+        0%, 50% { opacity: 1; }
+        51%, 100% { opacity: 0; }
+      }
+    </style>
+  </defs>
+  <rect x="0.75" y="0.75" width="1198.5" height="266.5" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="1.5"/>
+  <path d="M1 14C1 6.82 6.82 1 14 1H1186C1193.18 1 1199 6.82 1199 14V40H1V14Z" fill="#111827"/>
+  <line x1="1" y1="40" x2="1199" y2="40" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="24" cy="20.5" r="5.5" fill="#F87171"/>
+  <circle cx="44" cy="20.5" r="5.5" fill="#FBBF24"/>
+  <circle cx="64" cy="20.5" r="5.5" fill="#34D399"/>
+  <text x="600" y="25" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#94A3B8">ashwani@kanpur  —  ~/profile/about.py</text>
+
+  <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14">
+    <text x="26" y="72" fill="#475569">01</text>
+    <text x="64" y="72" fill="#38BDF8">developer <tspan fill="#94A3B8">=</tspan> <tspan fill="#CBD5E1">{</tspan></text>
+
+    <text x="26" y="99" fill="#475569">02</text>
+    <text x="92" y="99" fill="#7DD3FC">"name"<tspan fill="#94A3B8">:      </tspan><tspan fill="#34D399">"Ashwani Vishwakarma"</tspan><tspan fill="#94A3B8">,</tspan></text>
+
+    <text x="26" y="126" fill="#475569">03</text>
+    <text x="92" y="126" fill="#7DD3FC">"education"<tspan fill="#94A3B8">: </tspan><tspan fill="#34D399">"BCA Graduate · MCA Student"</tspan><tspan fill="#94A3B8">,</tspan></text>
+
+    <text x="26" y="153" fill="#475569">04</text>
+    <text x="92" y="153" fill="#7DD3FC">"focus"<tspan fill="#94A3B8">:     [</tspan><tspan fill="#FBBF24">"Python Backends"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#FBBF24">"REST APIs"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#FBBF24">"AI &amp; LLM Pipelines"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#FBBF24">"Automation"</tspan><tspan fill="#94A3B8">],</tspan></text>
+
+    <text x="26" y="180" fill="#475569">05</text>
+    <text x="92" y="180" fill="#7DD3FC">"databases"<tspan fill="#94A3B8">: [</tspan><tspan fill="#FBBF24">"PostgreSQL"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#FBBF24">"MongoDB"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#FBBF24">"SQLite"</tspan><tspan fill="#94A3B8">],</tspan></text>
+
+    <text x="26" y="207" fill="#475569">06</text>
+    <text x="92" y="207" fill="#7DD3FC">"building"<tspan fill="#94A3B8">:  </tspan><tspan fill="#34D399">"FastAPI SaaS apps, scraping engines &amp; autonomous Telegram bots"</tspan><tspan fill="#94A3B8">,</tspan></text>
+
+    <text x="26" y="234" fill="#475569">07</text>
+    <text x="64" y="234" fill="#CBD5E1">}</text>
+
+    <text x="112" y="234" fill="#64748B"># <tspan fill="#38BDF8">portfolio:</tspan> https://ashwani.online  <tspan class="cur" fill="#34D399">▋</tspan></text>
+  </g>
+</svg>
