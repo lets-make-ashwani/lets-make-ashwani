@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="195" viewBox="0 0 570 195" fill="none">
+  <defs>
+    <linearGradient id="stTop" x1="0" y1="0" x2="570" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="stBg" x1="0" y1="0" x2="570" y2="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="568.5" height="193.5" rx="14" fill="url(#stBg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="16" y="0" width="538" height="3.5" rx="1.75" fill="url(#stTop)"/>
+
+  <text x="26" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">GitHub Overview</text>
+  <text x="544" y="35" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#64748B">lets-make-ashwani</text>
+  <line x1="26" y1="49" x2="544" y2="49" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- 2x2 metric grid -->
+  <g>
+    <rect x="26" y="64" width="248" height="46" rx="10" fill="#0F172A" stroke="#1E293B"/>
+    <text x="42" y="83" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#94A3B8">PUBLIC REPOSITORIES</text>
+    <text x="258" y="94" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#38BDF8">31</text>
+
+    <rect x="296" y="64" width="248" height="46" rx="10" fill="#0F172A" stroke="#1E293B"/>
+    <text x="312" y="83" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#94A3B8">TOTAL COMMITS</text>
+    <text x="528" y="94" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#34D399">440+</text>
+
+    <rect x="26" y="120" width="248" height="46" rx="10" fill="#0F172A" stroke="#1E293B"/>
+    <text x="42" y="139" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#94A3B8">TOPICS CURATED</text>
+    <text x="258" y="150" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#818CF8">248</text>
+
+    <rect x="296" y="120" width="248" height="46" rx="10" fill="#0F172A" stroke="#1E293B"/>
+    <text x="312" y="139" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#94A3B8">ACTIVE SINCE</text>
+    <text x="528" y="150" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#FBBF24">2025</text>
+  </g>
+
+  <text x="26" y="182" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#475569">Snapshot verified via GitHub API · Dec 2026</text>
+</svg>

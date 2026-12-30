@@ -6,7 +6,7 @@
 
 <a href="https://ashwani.online"><img src="https://img.shields.io/badge/Portfolio-ashwani.online-0B1120?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Portfolio" /></a>&nbsp;
 <a href="https://www.linkedin.com/in/ashwani-vishwakarma-54104432a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0B1120?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>&nbsp;
-<a href="https://x.com/ashwaniVish1508"><img src="https://img.shields.io/badge/X-@ashwaniVish1508-0B1120?style=for-the-badge&logo=x&logoColor=FFFFFF" alt="X" /></a>&nbsp;
+<a href="https://x.com/ashwaniVish1508"><img src="https://img.shields.io/badge/@ashwaniVish1508-0B1120?style=for-the-badge&logo=x&logoColor=FFFFFF" alt="X" /></a>&nbsp;
 <a href="mailto:ashwaniv1508@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-0B1120?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>&nbsp;
 <img src="https://img.shields.io/github/followers/lets-make-ashwani?style=for-the-badge&label=Followers&color=1E293B&labelColor=0B1120&logo=github&logoColor=FFFFFF" alt="GitHub Followers" />
 
@@ -34,9 +34,9 @@
 
 ![Groq API](https://img.shields.io/badge/Groq_API-111827?style=flat-square&logo=lightning&logoColor=F55036)
 ![Gemini API](https://img.shields.io/badge/Gemini_API-111827?style=flat-square&logo=googlegemini&logoColor=8E75B2)
-![Playwright](https://img.shields.io/badge/Playwright-111827?style=flat-square&logo=playwright&logoColor=2EAD33)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&labelColor=111827)
 ![Telegram Bots](https://img.shields.io/badge/Telegram_Bots-111827?style=flat-square&logo=telegram&logoColor=26A5E4)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-111827?style=flat-square&logo=sqlalchemy&logoColor=D71F00)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-111827?style=flat-square&logo=sqlalchemy&logoColor=F87171)
 ![Render](https://img.shields.io/badge/Render-111827?style=flat-square&logo=render&logoColor=46E3B7)
 ![OpenCV](https://img.shields.io/badge/OpenCV-111827?style=flat-square&logo=opencv&logoColor=5C3EE8)
 
@@ -89,8 +89,16 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=lets-make-ashwani&show_icons=true&hide_border=true&bg_color=0B1120&title_color=38BDF8&icon_color=34D399&text_color=CBD5E1&border_radius=12" alt="GitHub Stats" />&nbsp;&nbsp;
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lets-make-ashwani&layout=compact&langs_count=8&hide_border=true&bg_color=0B1120&title_color=38BDF8&text_color=CBD5E1&border_radius=12" alt="Top Languages" />
+<table align="center" border="0" cellpadding="6" cellspacing="0">
+  <tr>
+    <td width="50%" align="center" style="border:none;">
+      <img src="./assets/stats.svg" alt="GitHub Overview" width="100%" />
+    </td>
+    <td width="50%" align="center" style="border:none;">
+      <img src="./assets/top-langs.svg" alt="Most Used Languages" width="100%" />
+    </td>
+  </tr>
+</table>
 
 <br/><br/>
 
